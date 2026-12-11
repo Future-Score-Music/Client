@@ -1,0 +1,4 @@
+node_modules/
+release/
+*.blockmap
+.DS_Store
